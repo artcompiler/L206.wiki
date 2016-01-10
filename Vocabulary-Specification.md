@@ -106,6 +106,36 @@ Takes an integer and the 'play' object and sets the game's spacing between tiles
 
 ---
 
+# rounding
+
+**rounding** number object -> object
+
+#### Definition
+
+Takes an integer and the 'play' object and sets the game's rounding on edges. If not specified, this defaults to 3 pixels, as the original game.
+
+#### Examples
+
+[`rounding 10 play`](http://www.graffiticode.com/item?id=27989)
+
+`rounding -10 play`
+> ERROR _Argument must be a positive number._
+
+#### Errors
+
+1. _Argument Data invalid._
+2. _Argument must be a positive number._
+
+#### Tests
+
+- [x] Test range of numbers
+- [x] rounding 0
+- [x] rounding 20
+- [x] rounding 100
+- [x] rounding -15
+
+---
+
 # goal
 
 **goal** number object -> object
@@ -156,8 +186,8 @@ Takes an integer or array thereof and the 'play' object and sets the game's seed
 
 #### Tests
 
-- [ ] Test range of numbers
-- [ ] seed 0
+- [x] Test range of numbers
+- [x] seed 0
 - [x] seed 4
 - [x] seed -4
 - [x] seed 1024
