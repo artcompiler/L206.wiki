@@ -167,3 +167,165 @@ Takes an integer or array thereof and the 'play' object and sets the game's seed
 - [x] seed [2, 2, 'er', 4]
 
 ---
+
+# mode
+
+**mode** string object -> object
+
+#### Definition
+
+Takes in a string specifying the mode parameters and the 'play' object and sets the mode for tile combination.
+
+#### Mode Options
+* add: The default, which adds tiles of the same value together.
+* mult: Multiplies tiles of the same value together.
+* div: Divides tiles that are divisible together, always using the lower of the two as the denominator.
+* any: Removes the check for same value and divisibility, allowing any two tiles to merge via the other specified rules.
+* button: Adds a button that allows toggling between add, mult, and div within game. This can be combined with 'any'.
+* fibb: Adds numbers together based on the fibonacci sequence, and overrides other mode options. It is suggested to use a use a seed of 1 for this mode.
+* threes: Adds numbers based on the rules for Threes (1s and 2s add together, 3s and multiples thereof add together), and overrides other mode options. It is suggested to use a seed of [1, 2, 3] for this mode.
+
+#### Examples
+
+[`mode "mult" play`](http://www.graffiticode.com/item?id=27981)
+
+[`mode "button" play`](http://www.graffiticode.com/item?id=27983)
+
+#### Errors
+
+1. _Argument Data invalid._
+
+---
+
+# tilecolor
+
+**tilecolor** list[object] | list[string] object -> object
+
+#### Definition
+
+Takes in an array of hex or rgb colors and the 'play' object and sets the colors the tiles will interpolate between. The first number will be the color of the minimum seed value tile, while the second will be the color of the goal tile.
+
+#### Examples
+
+[`tilecolor ['#e4daee', '#c22eed'] play`](http://www.graffiticode.com/item?id=27984)
+
+#### Errors
+
+1. _Argument Data invalid._
+2. _Please provide a valid array of colors._
+3. _Index %i is not a valid hex string or rgb color._
+
+#### Tests
+
+- [ ] fill with correct rgb colors
+- [x] fill with correct hex colors
+- [ ] fill with one hex color and one invalid string
+- [ ] fill with one rgb color and one invalid string
+- [ ] fill with one rgb color and one hex color
+
+---
+
+# rgb
+
+**rgb** number number number -> object
+
+#### Definition
+
+Takes in three positive numbers below 255, and outputs a color to be used by the tilecolor function. This does not require a specified object, and is typically passed in as a parameter to the aforementioned function.
+
+#### Examples
+
+`rgb 255 0 0`
+> `{ "r": 255, "g": 0, "b": 0 }`
+
+#### Errors
+
+1. _Argument must be between 0 and 255._
+
+#### Tests
+
+- [x] Test range of colors
+- [x] rgb 0 0 0
+- [x] rgb 255 0 0
+- [x] rgb 0 255 0
+- [x] rgb 0 0 255
+- [x] rgb 300 0 0
+- [x] rgb 0 300 0
+- [x] rgb 0 0 300
+- [x] rgb -100 0 0
+- [x] rgb 0 -100 0
+- [x] rgb 0 0 -100
+
+---
+
+# title
+
+**title** string object -> object
+
+#### Definition
+
+Takes in a string and the 'play' object and sets the title displayed above the game.
+
+#### Examples
+
+[`title "2048" play`](http://www.graffiticode.com/item?id=27985)
+
+#### Errors
+
+1. _Argument Data invalid._
+
+---
+
+# description
+
+**description** string object -> object
+
+#### Definition
+
+Takes in a string and the 'play' object and sets the description text displayed above the game.
+
+#### Examples
+
+[`description "Join the numbers and get to the 2048 tile!" play`](http://www.graffiticode.com/item?id=27986)
+
+#### Errors
+
+1. _Argument Data invalid._
+
+---
+
+# score
+
+**score** object -> object
+
+#### Definition
+
+Takes in the 'play' object and allows the current and best score to be displayed.
+
+#### Examples
+
+[`score play`](http://www.graffiticode.com/item?id=27987)
+
+#### Errors
+
+1. _Argument Data invalid._
+
+---
+
+# style
+
+**style** record object -> object
+
+#### Definition
+
+Takes in a record of style parameters and the 'play' object and alters the style of the score, title, and description functions if they have not already been modified by a previous style call.
+
+#### Examples
+
+[`style {font-style: 'italic'} description "Join the numbers and get to the 2048 tile!" play`](http://www.graffiticode.com/item?id=27988)
+
+#### Errors
+
+1. _Argument Data invalid._
+
+---
