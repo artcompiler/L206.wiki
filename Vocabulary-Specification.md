@@ -66,9 +66,9 @@ Takes an integer and the 'play' object and sets the game's dimensions in pixels.
 
 #### Tests
 
-- [ ] Test range of numbers
+- [x] Test range of numbers
 - [x] size 0
-- [ ] size 250
+- [x] size 250
 - [x] size 750
 - [x] size -500
 
