@@ -294,11 +294,26 @@ Takes in three positive numbers below 255, and outputs a color to be used by the
 
 #### Definition
 
-Takes in a record of style parameters and the 'play' object and alters the style of the score, title, and description functions if they have not already been modified by a previous style call.
+Takes in a record of style parameters and the 'play' object and changes the display style of the game accordingly. This modifies aesthetics such as rounding, color, and font parameters, and determines whether particular aspects of the game will be displayed, such as score or title.
+
+#### Categories
+* title: determines whether the title displays and modifies its font options.
+* description: determines whether the description displays and modifies its font options.
+* score: determines whether the score displays and modifies its font options and box color.
+* button: modifies the font options and box colors of the button or buttons.
+* grid: modifies the tile font options and grid box colors.
+
+#### Parameters
+* font-size, font-color, font-family, font-weight, font-style, text-decoration: As the CSS style options of the same name.
+* rounding: determines the rounding for boxes in the given category.
+* background: determines the back color for boxes in the given category.
+* foreground: determines the color of the grid boxes in the grid category.
+* label-color: determines the color of the upper label in the score category.
+* color-selected: determines the color of the currently selected radio button in the button category.
 
 #### Examples
 
-[`style {font-style: 'italic'} description "Join the numbers and get to the 2048 tile!" play`](http://www.graffiticode.com/item?id=27988)
+[`style {description: {font-style: 'italic', label: "Join the numbers and get to the 2048 tile!"}} play`](http://www.graffiticode.com/item?id=27988)
 
 #### Errors
 
