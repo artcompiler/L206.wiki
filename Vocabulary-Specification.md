@@ -8,7 +8,7 @@ Sets up and starts the game, providing any defaults that are not specified. All 
 
 #### Examples
 
-[`play`](http://www.graffiticode.com/item?id=27961)
+[`play`](http://www.graffiticode.com/item?id=25655)
 
 ---
 
@@ -313,7 +313,7 @@ Takes in a record of style parameters and the 'play' object and changes the disp
 
 #### Examples
 
-[`style {description: {font-style: 'italic', label: "Join the numbers and get to the 2048 tile!"}} play`](http://www.graffiticode.com/item?id=27988)
+[`style {description: {font-style: 'italic', label: "Join the numbers and get to the 2048 tile!"}} play`](http://www.graffiticode.com/item?id=42035)
 
 #### Errors
 
