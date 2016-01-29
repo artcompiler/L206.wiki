@@ -245,16 +245,16 @@ Takes in three positive numbers below 255, and outputs a color to be used by the
 #### Tests
 
 - [x] Test range of colors
-- [x] rgb 0 0 0
-- [x] rgb 255 0 0
-- [x] rgb 0 255 0
-- [x] rgb 0 0 255
-- [x] rgb 300 0 0
-- [x] rgb 0 300 0
-- [x] rgb 0 0 300
-- [x] rgb -100 0 0
-- [x] rgb 0 -100 0
-- [x] rgb 0 0 -100
+- [x] [`rgb 0 0 0`](http://www.graffiticode.com/item?id=48562)
+- [x] [`rgb 255 0 0`](http://www.graffiticode.com/item?id=48560)
+- [x] [`rgb 0 255 0`](http://www.graffiticode.com/item?id=48565)
+- [x] [`rgb 0 0 255`](http://www.graffiticode.com/item?id=48568)
+- [x] rgb 300 0 0: ERROR
+- [x] rgb 0 300 0: ERROR
+- [x] rgb 0 0 300: ERROR
+- [x] rgb -100 0 0: ERROR
+- [x] rgb 0 -100 0: ERROR
+- [x] rgb 0 0 -100: ERROR
 
 ---
 
