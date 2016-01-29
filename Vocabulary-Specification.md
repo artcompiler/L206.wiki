@@ -358,6 +358,16 @@ Takes in a record of style parameters and the 'game' object and changes the disp
 
 [`style {description: {font-style: 'italic', label: "Join the numbers and get to the 2048 tile!"}} game`](http://www.graffiticode.com/item?id=51398)
 
+[`style {title: {font-weight: 'normal', font-size: 90, label: "2048"}} game`](http://www.graffiticode.com/item?id=51763)
+
+[`style {score: {text-decoration: 'underline', label-color: 'red'}} game`](http://www.graffiticode.com/item?id=51977)
+
+[`style {button: {font-family: '"Times New Roman", Georgia, Serif;', background: '#004400', rounding: 10}} game`](http://www.graffiticode.com/item?id=52053)
+
+[`style {grid: {foreground: 'rgba(200, 200, 200, 0.5)'}} game`](http://www.graffiticode.com/item?id=52067)
+
+[`style {grid: {foreground: 'rgba(200, 200, 200, 0.5)', background: '#222222'}, score: {background: '#004400'}} game`](http://www.graffiticode.com/item?id=52072)
+
 #### Errors
 
 1. _Argument Data invalid._
