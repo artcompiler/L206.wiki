@@ -217,11 +217,11 @@ Takes in an array of hex or rgb colors and the 'play' object and sets the colors
 
 #### Tests
 
-- [x] fill with correct rgb colors
-- [x] fill with correct hex colors
+- [x] [`fill with correct rgb colors`](http://www.graffiticode.com/item?id=27068)
+- [x] [`fill with correct hex colors`](http://www.graffiticode.com/item?id=27984)
 - [x] fill with one hex color and one invalid string
 - [x] fill with one rgb color and one invalid string
-- [x] fill with one rgb color and one hex color
+- [x] [`fill with one rgb color and one hex color`](http://www.graffiticode.com/item?id=48549)
 
 ---
 
