@@ -36,8 +36,8 @@ Takes an integer and the 'play' object and sets the game's number of tile spaces
 
 - [x] Test range of numbers
 - [x] grid 0
-- [x] grid 100
-- [x] grid 8
+- [x] [`grid 20`](http://www.graffiticode.com/item?id=48457)
+- [x] [`grid 8`](http://www.graffiticode.com/item?id=27962)
 - [x] grid -8
 
 ---
@@ -68,8 +68,8 @@ Takes an integer and the 'play' object and sets the game's dimensions in pixels.
 
 - [x] Test range of numbers
 - [x] size 0
-- [x] size 250
-- [x] size 750
+- [x] [`size 250`](http://www.graffiticode.com/item?id=27966)
+- [x] [`size 750`](http://www.graffiticode.com/item?id=27967)
 - [x] size -500
 
 ---
@@ -100,39 +100,9 @@ Takes an integer and the 'play' object and sets the game's spacing between tiles
 
 - [x] Test range of numbers
 - [x] spacing 0
-- [x] spacing 20
-- [x] spacing 100
+- [x] [`spacing 20`](http://www.graffiticode.com/item?id=27969)
+- [x] [`spacing 50`](http://www.graffiticode.com/item?id=48535)
 - [x] spacing -15
-
----
-
-# rounding
-
-**rounding** number object -> object
-
-#### Definition
-
-Takes an integer and the 'play' object and sets the game's rounding on edges. If not specified, this defaults to 3 pixels, as the original game.
-
-#### Examples
-
-[`rounding 10 play`](http://www.graffiticode.com/item?id=27989)
-
-`rounding -10 play`
-> ERROR _Argument must be a positive number._
-
-#### Errors
-
-1. _Argument Data invalid._
-2. _Argument must be a positive number._
-
-#### Tests
-
-- [x] Test range of numbers
-- [x] rounding 0
-- [x] rounding 20
-- [x] rounding 100
-- [x] rounding -15
 
 ---
 
@@ -160,8 +130,8 @@ Takes an integer and the 'play' object and sets the game's goal value. This dete
 
 - [x] Test range of numbers
 - [x] goal 0
-- [x] goal 4096
-- [x] goal 8
+- [x] [`goal 4096`](http://www.graffiticode.com/item?id=48539)
+- [x] [`goal 8`](http://www.graffiticode.com/item?id=27972)
 - [x] goal -8
 
 ---
@@ -188,12 +158,12 @@ Takes an integer or array thereof and the 'play' object and sets the game's seed
 
 - [x] Test range of numbers
 - [x] seed 0
-- [x] seed 4
+- [x] [`seed 4`](http://www.graffiticode.com/item?id=27973)
 - [x] seed -4
-- [x] seed 1024
+- [x] [`seed 1024`](http://www.graffiticode.com/item?id=27978)
 - [x] seed 'er'
-- [x] seed [2, 8]
-- [x] seed [2, 2, 4]
+- [x] [`seed [2, 8]`](http://www.graffiticode.com/item?id=27979)
+- [x] [`seed [2, 2, 4]`](http://www.graffiticode.com/item?id=27980)
 - [x] seed [2, 2, 'er', 4]
 
 ---
