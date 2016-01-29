@@ -1,14 +1,14 @@
-# play
+# game
 
-**play** -> object
+**game** -> object
 
 #### Definition
 
-Sets up and starts the game, providing any defaults that are not specified. All functions, unless otherwise stated, take 'play' or another function that acts on 'play' as a parameter. As such, it should typically be at the end of the expression.
+Sets up and starts the game, providing any defaults that are not specified. All functions, unless otherwise stated, take 'game' or another function that acts on 'game' as a parameter. As such, it should typically be at the end of the expression.
 
 #### Examples
 
-[`play`](http://www.graffiticode.com/item?id=25655)
+[`game`](http://www.graffiticode.com/item?id=50653)
 
 ---
 
@@ -18,13 +18,13 @@ Sets up and starts the game, providing any defaults that are not specified. All 
 
 #### Definition
 
-Takes an integer and the 'play' object and sets the game's number of tile spaces. The size of the tile spaces will be altered to fit the dimensions of the board. If not specified, this defaults to 4, as the original game.
+Takes an integer and the 'game' object and sets the game's number of tile spaces. The size of the tile spaces will be altered to fit the dimensions of the board. If not specified, this defaults to 4, as the original game.
 
 #### Examples
 
-[`grid 8 play`](http://www.graffiticode.com/item?id=27962)
+[`grid 8 game`](http://www.graffiticode.com/item?id=50756)
 
-`grid -8 play`
+`grid -8 game`
 > ERROR _Argument must be a positive number._
 
 #### Errors
@@ -48,15 +48,15 @@ Takes an integer and the 'play' object and sets the game's number of tile spaces
 
 #### Definition
 
-Takes an integer and the 'play' object and sets the game's dimensions in pixels. The size of the tile spaces will be altered to fit the dimensions of the board. If not specified, this defaults to 500 pixels, as the original game.
+Takes an integer and the 'game' object and sets the game's dimensions in pixels. The size of the tile spaces will be altered to fit the dimensions of the board. If not specified, this defaults to 500 pixels, as the original game.
 
 #### Examples
 
-[`size 250 play`](http://www.graffiticode.com/item?id=27966)
+[`size 250 game`](http://www.graffiticode.com/item?id=50774)
 
-[`size 750 play`](http://www.graffiticode.com/item?id=27967)
+[`size 750 game`](http://www.graffiticode.com/item?id=50784)
 
-`size -250 play`
+`size -250 game`
 > ERROR _Argument must be a positive number._
 
 #### Errors
@@ -80,15 +80,15 @@ Takes an integer and the 'play' object and sets the game's dimensions in pixels.
 
 #### Definition
 
-Takes an integer and the 'play' object and sets the game's spacing between tiles. As with the previous functions, this alters the tile sizes to fit. If not specified, this defaults to 15 pixels, as the original game.
+Takes an integer and the 'game' object and sets the game's spacing between tiles. As with the previous functions, this alters the tile sizes to fit. If not specified, this defaults to 15 pixels, as the original game.
 
 #### Examples
 
-[`spacing 5 play`](http://www.graffiticode.com/item?id=27968)
+[`spacing 5 game`](http://www.graffiticode.com/item?id=50809)
 
-[`spacing 20 play`](http://www.graffiticode.com/item?id=27969)
+[`spacing 20 game`](http://www.graffiticode.com/item?id=50827)
 
-`spacing -15 play`
+`spacing -15 game`
 > ERROR _Argument must be a positive number._
 
 #### Errors
@@ -112,13 +112,13 @@ Takes an integer and the 'play' object and sets the game's spacing between tiles
 
 #### Definition
 
-Takes an integer and the 'play' object and sets the game's goal value. This determines when the victory screen is displayed, and the interpolation of the color range (discussed later). If not specified, this defaults to 2048, as the original game.
+Takes an integer and the 'game' object and sets the game's goal value. This determines when the victory screen is displayed, and the interpolation of the color range (discussed later). If not specified, this defaults to 2048, as the original game.
 
 #### Examples
 
-[`goal 8 play`](http://www.graffiticode.com/item?id=27972)
+[`goal 8 game`](http://www.graffiticode.com/item?id=50870)
 
-`goal -8 play`
+`goal -8 game`
 > ERROR _Argument must be a positive number._
 
 #### Errors
@@ -142,11 +142,11 @@ Takes an integer and the 'play' object and sets the game's goal value. This dete
 
 #### Definition
 
-Takes an integer or array thereof and the 'play' object and sets the game's seed value or values. This determines what tiles are randomly added whenever a tile move is made or the game is started. Each value in the array is given an equal probability; to adjust this, the same number can be added multiple times. As with goal, the minimum seed influences the color interpolation of the tiles. If not specified, this defaults to a 90% chance of a 2 and a 10% chance of a 4, as the original game.
+Takes an integer or array thereof and the 'game' object and sets the game's seed value or values. This determines what tiles are randomly added whenever a tile move is made or the game is started. Each value in the array is given an equal probability; to adjust this, the same number can be added multiple times. As with goal, the minimum seed influences the color interpolation of the tiles. If not specified, this defaults to a 90% chance of a 2 and a 10% chance of a 4, as the original game.
 
 #### Examples
 
-[`seed 4 play`](http://www.graffiticode.com/item?id=27973)
+[`seed 4 game`](http://www.graffiticode.com/item?id=50953)
 
 #### Errors
 
@@ -174,7 +174,7 @@ Takes an integer or array thereof and the 'play' object and sets the game's seed
 
 #### Definition
 
-Takes in a string specifying the mode parameters and the 'play' object and sets the mode for tile combination.
+Takes in a string specifying the mode parameters and the 'game' object and sets the mode for tile combination.
 
 #### Mode Options
 * add: The default, which adds tiles of the same value together.
@@ -187,9 +187,9 @@ Takes in a string specifying the mode parameters and the 'play' object and sets 
 
 #### Examples
 
-[`mode "mult" play`](http://www.graffiticode.com/item?id=27981)
+[`mode "mult" game`](http://www.graffiticode.com/item?id=51159)
 
-[`mode "button" play`](http://www.graffiticode.com/item?id=27983)
+[`mode "button" game`](http://www.graffiticode.com/item?id=51209)
 
 #### Errors
 
@@ -203,11 +203,11 @@ Takes in a string specifying the mode parameters and the 'play' object and sets 
 
 #### Definition
 
-Takes in an array of hex or rgb colors and the 'play' object and sets the colors the tiles will interpolate between. The first number will be the color of the minimum seed value tile, while the second will be the color of the goal tile.
+Takes in an array of hex or rgb colors and the 'game' object and sets the colors the tiles will interpolate between. The first number will be the color of the minimum seed value tile, while the second will be the color of the goal tile.
 
 #### Examples
 
-[`tilecolor ['#e4daee', '#c22eed'] play`](http://www.graffiticode.com/item?id=27984)
+[`tilecolor ['#e4daee', '#c22eed'] game`](http://www.graffiticode.com/item?id=27984)
 
 #### Errors
 
@@ -258,13 +258,85 @@ Takes in three positive numbers below 255, and outputs a color to be used by the
 
 ---
 
+# title
+
+**title** string object -> object
+
+#### Definition
+
+Takes in a string specifying the title text and the 'game' object and displays the title.
+
+#### Examples
+
+[`title "2048" game`](http://www.graffiticode.com/item?id=50656)
+
+#### Errors
+
+1. _Argument Data invalid._
+
+---
+
+# description
+
+**description** string object -> object
+
+#### Definition
+
+Takes in a string specifying the description text and the 'game' object and displays the description.
+
+#### Examples
+
+[`description "Join the numbers and get to the 2048 tile!" game`](http://www.graffiticode.com/item?id=50658)
+
+#### Errors
+
+1. _Argument Data invalid._
+
+---
+
+# score
+
+**score** object -> object
+
+#### Definition
+
+Takes in the 'game' object and displays the score.
+
+#### Examples
+
+[`score game`](http://www.graffiticode.com/item?id=50697)
+
+#### Errors
+
+1. _Argument Data invalid._
+
+---
+
+# button
+
+**button** object -> object
+
+#### Definition
+
+Takes in the 'game' object and displays the 'New Game' button.
+
+#### Examples
+
+[`button game`](http://www.graffiticode.com/item?id=50730)
+
+#### Errors
+
+1. _Argument Data invalid._
+
+---
+
 # style
 
 **style** record object -> object
 
 #### Definition
 
-Takes in a record of style parameters and the 'play' object and changes the display style of the game accordingly. This modifies aesthetics such as rounding, color, and font parameters, and determines whether particular aspects of the game will be displayed, such as score or title.
+Takes in a record of style parameters and the 'game' object and changes the display style of the game accordingly. This modifies aesthetics such as rounding, color, and font parameters, and determines whether particular aspects of the game will be displayed, such as score or title.
 
 #### Categories
 * title: determines whether the title displays and modifies its font options.
@@ -275,6 +347,7 @@ Takes in a record of style parameters and the 'play' object and changes the disp
 
 #### Parameters
 * font-size, font-color, font-family, font-weight, font-style, text-decoration: As the CSS style options of the same name.
+* label: sets the text for the given category, for title and description.
 * rounding: determines the rounding for boxes in the given category.
 * background: determines the back color for boxes in the given category.
 * foreground: determines the color of the grid boxes in the grid category.
@@ -283,7 +356,7 @@ Takes in a record of style parameters and the 'play' object and changes the disp
 
 #### Examples
 
-[`style {description: {font-style: 'italic', label: "Join the numbers and get to the 2048 tile!"}} play`](http://www.graffiticode.com/item?id=42035)
+[`style {description: {font-style: 'italic', label: "Join the numbers and get to the 2048 tile!"}} game`](http://www.graffiticode.com/item?id=51398)
 
 #### Errors
 
