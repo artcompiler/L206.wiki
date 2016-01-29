@@ -35,10 +35,10 @@ Takes an integer and the 'play' object and sets the game's number of tile spaces
 #### Tests
 
 - [x] Test range of numbers
-- [x] grid 0
+- [x] grid 0: ERROR
 - [x] [`grid 20`](http://www.graffiticode.com/item?id=48457)
 - [x] [`grid 8`](http://www.graffiticode.com/item?id=27962)
-- [x] grid -8
+- [x] grid -8: ERROR
 
 ---
 
@@ -67,10 +67,10 @@ Takes an integer and the 'play' object and sets the game's dimensions in pixels.
 #### Tests
 
 - [x] Test range of numbers
-- [x] size 0
+- [x] size 0: ERROR
 - [x] [`size 250`](http://www.graffiticode.com/item?id=27966)
 - [x] [`size 750`](http://www.graffiticode.com/item?id=27967)
-- [x] size -500
+- [x] size -500: ERROR
 
 ---
 
@@ -99,10 +99,10 @@ Takes an integer and the 'play' object and sets the game's spacing between tiles
 #### Tests
 
 - [x] Test range of numbers
-- [x] spacing 0
+- [x] spacing 0: ERROR
 - [x] [`spacing 20`](http://www.graffiticode.com/item?id=27969)
 - [x] [`spacing 50`](http://www.graffiticode.com/item?id=48535)
-- [x] spacing -15
+- [x] spacing -15: ERROR
 
 ---
 
@@ -129,10 +129,10 @@ Takes an integer and the 'play' object and sets the game's goal value. This dete
 #### Tests
 
 - [x] Test range of numbers
-- [x] goal 0
+- [x] goal 0: ERROR
 - [x] [`goal 4096`](http://www.graffiticode.com/item?id=48539)
 - [x] [`goal 8`](http://www.graffiticode.com/item?id=27972)
-- [x] goal -8
+- [x] goal -8: ERROR
 
 ---
 
@@ -157,14 +157,14 @@ Takes an integer or array thereof and the 'play' object and sets the game's seed
 #### Tests
 
 - [x] Test range of numbers
-- [x] seed 0
+- [x] seed 0: ERROR
 - [x] [`seed 4`](http://www.graffiticode.com/item?id=27973)
-- [x] seed -4
+- [x] seed -4: ERROR
 - [x] [`seed 1024`](http://www.graffiticode.com/item?id=27978)
-- [x] seed 'er'
+- [x] seed 'er': ERROR
 - [x] [`seed [2, 8]`](http://www.graffiticode.com/item?id=27979)
 - [x] [`seed [2, 2, 4]`](http://www.graffiticode.com/item?id=27980)
-- [x] seed [2, 2, 'er', 4]
+- [x] seed [2, 2, 'er', 4]: ERROR
 
 ---
 
@@ -219,8 +219,8 @@ Takes in an array of hex or rgb colors and the 'play' object and sets the colors
 
 - [x] [`fill with correct rgb colors`](http://www.graffiticode.com/item?id=27068)
 - [x] [`fill with correct hex colors`](http://www.graffiticode.com/item?id=27984)
-- [x] fill with one hex color and one invalid string
-- [x] fill with one rgb color and one invalid string
+- [x] fill with one hex color and one invalid string: ERROR
+- [x] fill with one rgb color and one invalid string: ERROR
 - [x] [`fill with one rgb color and one hex color`](http://www.graffiticode.com/item?id=48549)
 
 ---
