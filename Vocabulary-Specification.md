@@ -362,7 +362,7 @@ Takes in a record of style parameters and the 'game' object and changes the disp
 
 [`style {score: {text-decoration: 'underline', label-color: 'red'}} game`](http://www.graffiticode.com/item?id=51977)
 
-[`style {button: {font-family: '"Times New Roman", Georgia, Serif;', background: '#004400', rounding: 10}} game`](http://www.graffiticode.com/item?id=52053)
+[`style {button: {font-family: 'Times New Roman', background: '#004400', rounding: 10}} game`](http://www.graffiticode.com/item?id=52075)
 
 [`style {grid: {foreground: 'rgba(200, 200, 200, 0.5)'}} game`](http://www.graffiticode.com/item?id=52067)
 
