@@ -182,8 +182,8 @@ Takes in a string specifying the mode parameters and the 'game' object and sets 
 * div: Divides tiles that are divisible together, always using the lower of the two as the denominator.
 * any: Removes the check for same value and divisibility, allowing any two tiles to merge via the other specified rules.
 * button: Adds a button that allows toggling between add, mult, and div within game. This can be combined with 'any'.
-* fibb: Adds numbers together based on the fibonacci sequence, and overrides other mode options. It is suggested to use a use a seed of 1 for this mode.
-* threes: Adds numbers based on the rules for Threes (1s and 2s add together, 3s and multiples thereof add together), and overrides other mode options. It is suggested to use a seed of [1, 2, 3] for this mode.
+* fibb: Adds numbers together based on the fibonacci sequence, and overrides other mode options. This also sets the seed to 1, though this can be manually changed.
+* threes: Adds numbers based on the rules for Threes (1s and 2s add together, 3s and multiples thereof add together), and overrides other mode options. This also sets the seed to [1, 2, 3], but this can be manually changed.
 
 #### Examples
 
