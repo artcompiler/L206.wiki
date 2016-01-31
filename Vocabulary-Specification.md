@@ -344,6 +344,7 @@ Takes in a record of style parameters and the 'game' object and changes the disp
 * score: determines whether the score displays and modifies its font options and box color.
 * button: modifies the font options and box colors of the button or buttons.
 * grid: modifies the tile font options and grid box colors.
+* message: modifies the win and loss messages (the buttons still use button styling by default).
 
 #### Parameters
 * font-size, font-color, font-family, font-weight, font-style, text-decoration: As the CSS style options of the same name.
@@ -367,6 +368,8 @@ Takes in a record of style parameters and the 'game' object and changes the disp
 [`style {grid: {foreground: 'rgba(200, 200, 200, 0.5)'}} game`](http://www.graffiticode.com/item?id=52067)
 
 [`style {grid: {foreground: 'rgba(200, 200, 200, 0.5)', background: '#222222'}, score: {background: '#004400'}} game`](http://www.graffiticode.com/item?id=52072)
+
+[`goal 32 style {message: {background: 'rgba(255, 200, 200, 0.5)', font-family: 'Times New Roman', font-size: 120}, button: {font-family: 'Tahoma', font-size: 40}} game`](http://www.graffiticode.com/item?id=53490)
 
 #### Errors
 
